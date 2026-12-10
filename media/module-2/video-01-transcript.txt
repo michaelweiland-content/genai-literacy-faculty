@@ -1,0 +1,19 @@
+Start a Purposeful Conversation
+
+Welcome to Module 2, Asking Better Questions.
+
+I would like you to bring forward the teaching-task brief you developed in Module 1. You may know what you want to change, or you may still be working out the problem. Either is a good starting point. Begin with the concern and what you hope to understand, and let the direction develop as you go.
+
+You will still hear the word prompt. A prompt is any request or direction you give the tool, including a short follow-up. In a conversation, each contribution shapes what happens next. You might explain your purpose, answer a question, correct an assumption, or ask to explore another possibility. The skill is attending to the exchange and deciding how to guide it.
+
+Consider a faculty member who says: students keep asking what this assignment requires. Help me work out what is unclear. Ask me a question before suggesting a rewrite. That opening names a need and a way to begin, without every detail. A relevant next question might ask which part of the assignment students ask about. The faculty member can then add only the context that matters.
+
+If you are unsure what information to provide, ask AI to help find the gap. For example, ask me one question that would help clarify the task. You can answer selectively, correct its premise, or say the information is unavailable. Clarification should move the work forward, not become a long intake interview.
+
+Some decisions come before the conversation. Check that the information and tool are appropriate before sharing anything. You can describe a pattern in general terms or use an instructor-created fictional example. Asking a tool to keep information private does not make it appropriate to share. You can also state an immediate work boundary, such as: preserve the learning objective and the assignment format. These boundaries apply to every conversation in this course.
+
+A good exchange may show that the original task needs to change. Perhaps you wanted a rewrite and now see that you first need to decide what evidence students should include. You can say that directly: I see the issue more clearly now; let's focus on the evidence requirement first. Changing direction thoughtfully is part of the work.
+
+For the required practice, choose an AI chat tool your institution provides, and use it directly. Then try an opening for your own task. State the concern, what you want help exploring, and any boundary needed at the start. If it is uncertain, invite a useful question.
+
+In the next video, we will look at how context builds as the exchange develops.

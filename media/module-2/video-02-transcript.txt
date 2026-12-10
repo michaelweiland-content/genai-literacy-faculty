@@ -1,0 +1,19 @@
+Build Context Together
+
+You do not need to put all useful context in the first message. As the exchange develops, add the details that affect the next decision. Building context together means making information explicit. It does not mean the tool knows your classroom or shares your disciplinary understanding.
+
+Let's return to the assignment from Video 1. The AI asks which part of the assignment students ask about most often. The faculty member replies: they ask whether to compare both explanations or choose one. That one detail narrows the issue in a way the AI could not have known. A small amount of specific context can redirect the whole exchange.
+
+I would like you to be clear about what you have observed and what you are inferring. Students asking about a requirement is an observation. Ambiguous wording is one possible explanation. Unless you make that distinction explicit, the AI may treat your suspicion as fact. You can say: I know they ask this; I have not yet determined why.
+
+Suppose the response says students need an introductory comparison exercise. You know they have already completed one. Add that information and question the premise: that assumes they have not practiced comparison; they have. What else should we consider? A focused correction is enough. You do not need to rebuild your opening message.
+
+AI may ask for more than the task requires. You can ask how a detail would change its suggestion, give a general description, or decline. For a question about assignment wording, individual student records are unnecessary.
+
+As the problem sharpens, name what a useful result should accomplish. In this example, the faculty member might say: a useful revision would make clear that students compare both explanations, without changing the evidence requirement. Those criteria did not need to be in the opening. Now they give you a way to evaluate suggestions.
+
+If the conversation gets long or shifts focus, briefly restate where you are. For example: our purpose is clarifying the directions; we have decided to keep the individual written comparison; and we are still deciding how to express the evidence requirement. If you ask AI to summarize instead, check the summary before relying on it.
+
+Your next message should respond to what actually happened. You might answer a useful question, correct an inference, provide a source, or ask to compare alternatives. Or you may have enough to stop and do something outside the chat.
+
+In the next video, we will question suggestions and decide when to stop.
