@@ -1,0 +1,17 @@
+Explore Explanations and Alternatives
+
+When a teaching problem feels familiar, it is easy to jump to a familiar solution. AI can help you slow that move by suggesting other explanations. The value is not a long list. Aim for two or three explanations that would lead to different decisions.
+
+Suppose AI responds to the unfamiliar-case difficulty by recommending that you explain the criterion again. Ask what makes that the leading explanation. Then add what you know: students explain the criterion accurately in familiar cases. That makes a simple knowledge gap less likely and opens other possibilities, such as difficulty spotting the relevant details in a new case.
+
+For each explanation, work through three steps. Start with a possible explanation. Then identify a useful check: what observation would make it more or less likely? Finally, name the decision each check could inform. For example, a plain-language version of the case could show whether the wording is part of the difficulty.
+
+Be cautious when an explanation makes a claim about students as people. Low participation does not by itself establish low motivation. Ask what task features could produce the same result. A simulated student response can suggest a question, but it cannot tell you what your students think.
+
+Once the need is clearer, I would like you to ask for a small number of approaches and the learning work each would require. One might make an expert's reasoning visible. Another might ask students to compare two brief cases. Ask how each connects to your learning goal and what it assumes.
+
+If you already prefer an approach, ask AI to examine its weaknesses. Ask where it might miss the learning need, require preparation students lack, or add workload without useful evidence. Weigh the critique as carefully as praise; AI can invent obstacles as easily as it overlooks them.
+
+By now, you may have two plausible approaches, a clearer view of their assumptions, and some questions worth checking. If the evidence is too thin, gather more information first.
+
+In the next video, we will compare approaches and choose a next step.

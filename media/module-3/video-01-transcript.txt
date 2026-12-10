@@ -1,0 +1,19 @@
+Examine the Teaching Challenge
+
+Welcome to Module 3, GenAI as a Teaching Partner.
+
+In Module 2, you practiced guiding a conversation. Now you will use that skill for a teaching decision. Start with the learning need. What should students be able to do, and what have you seen in their work? Before deciding what to build, use the conversation to examine the problem itself.
+
+Using AI as a teaching partner means inviting contributions to your thinking. It might help you identify an unanswered question, suggest an alternative, or challenge a plan. Those contributions remain suggestions to evaluate. You hold the evidence and make the decision.
+
+Consider an instructor who sees students name a decision criterion correctly but struggle to apply it to an unfamiliar case. That is the observation. The idea that students fail to recognize when the criterion applies is one interpretation. The case wording or their preparation could also explain it. You practiced this distinction in Module 2; here, apply it to student performance before an explanation becomes the premise of a plan.
+
+Name the outcome in terms of what students should do. For example, I want students to apply a decision criterion to a new case and support their choice with evidence. That gives the exchange a direction. A suggestion that only makes the activity more entertaining leaves that reasoning unchanged.
+
+Tell the tool what limits the decision. Students may have only a short practice period, uneven access to synchronous meetings, or a prerequisite that has not yet been taught. You may need to preserve the existing learning objective. These details can rule out a suggestion that otherwise sounds promising.
+
+An opening could sound like this: students should apply a criterion to a new case and support their choice. In familiar cases, many can, but explanations are weaker when the setting changes. I do not yet know why. Help me examine possible explanations, and ask what information would be useful next.
+
+I would like you to return to your own teaching task. Identify the intended performance, one observation, and an interpretation you have not yet verified. If you lack evidence, begin with a question to investigate.
+
+In the next video, we will explore explanations and alternatives.
