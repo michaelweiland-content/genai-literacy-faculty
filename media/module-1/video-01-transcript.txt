@@ -1,0 +1,19 @@
+GenAI in Your Faculty Practice
+
+Welcome to GenAI Literacy for Faculty, and to Module 1, GenAI and Your Role as a Faculty Member.
+
+In this course, you'll explore how generative AI can support your teaching, with your expertise guiding the work. Start by thinking of one part of your teaching you'd like to improve.
+
+Your experience with AI may be very different from a colleague's. Maybe you use it often, tried it and found the results uneven, or you're curious but unsure. Each is a fine starting point. What matters is your reasoning, not your enthusiasm.
+
+Generative AI can give you material to work with. It can suggest another way to explain a concept, offer possible examples, or flag wording that might be unclear. Then you respond: say what it missed, add context, or ask for another approach.
+
+Your expertise shapes this work in four ways. Disciplinary standards: you know which distinctions must stay. Course context: you know what students have covered. Knowledge of learners: you can tell when an example will help them. Teaching purpose: you know what students should be able to do afterward.
+
+Here's a business example. A marketing assignment asks students to compare two pricing strategies and defend one with evidence, and students keep asking what the directions mean. First, ask AI where the directions could be misunderstood. Next, examine its suggested wording for clarity and accuracy. Then keep the learning goal. If a revision turns the comparison into a summary, it has changed the task.
+
+For your first task, choose something you can inspect carefully, such as two examples or one set of instructions. You decide the disciplinary meaning, the learning expectations, and whether it suits your students. Keep student information out of this first exercise. You'll use an AI chat tool in this module to develop your teaching-task brief.
+
+I would like you to finish three statements: my teaching task is, a useful result would, and I would need to check. A few notes are enough. At the end of this module, you'll turn them into a short teaching-task brief.
+
+In the next video, we will look at what generative AI can and can't contribute.

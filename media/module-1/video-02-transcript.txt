@@ -1,0 +1,19 @@
+Capabilities and Limitations
+
+In Video 1, you chose a teaching task. Now imagine AI gives you a clear, well-organized response about it, with an explanation, an example, and a reference. Where would your review begin? In this video, we'll look at what AI can contribute, and where your judgment comes in.
+
+First, tell apart three kinds of support. A generated suggestion is something to examine. A verified source is one you've found and read yourself. Student evidence is what your learners actually did, like their work on a practice task. AI builds responses from patterns, so it can sound confident and still be wrong. A polished tone doesn't tell you which kind of support you have.
+
+AI can contribute in five useful ways. It can draft a first version of assignment directions. It can reframe an idea in different words. It can compare two approaches to a class discussion. It can organize material you provide into a checklist. And it can suggest questions you hadn't considered. Each gives you something to work with, not something finished.
+
+Here's an invented example from a marketing course. Stores that ran a loyalty program had higher sales, and AI concludes that the program caused the higher sales. Check the claim: does the data show a cause, or only a link? Then check what's missing. The stores may have differed in size or location. Clear wording can still carry a weak argument.
+
+Next, check two things. Is it accurate? Do the concepts and evidence hold up in your field? Does it fit? Does it serve these learners and this learning goal? A correct explanation might assume math your students haven't studied. Simpler wording still needs to keep the thinking students must do.
+
+AI can invent references, or misstate real ones. So ask three questions. Does it exist? Find the actual source. Does it support the claim? Read the relevant passage. Is it suitable here? Think about its authority and level. Asking AI whether it's correct doesn't count as a check. If you can't verify a reference, leave it out.
+
+Your review ends in a decision. Keep what meets your criteria. Revise wording that needs work. Verify claims before relying on them. Reject what's wrong or unsuitable. You can decide differently about different parts of one response.
+
+I would like you to return to your task from Video 1 and finish two statements: AI could help me, and before using the result, I would check. Name a specific check, like making sure a new example keeps the distinction students need. Keep your notes for the module reflection.
+
+In the next video, Helpful, Risky, or Not Appropriate, we will look at the whole proposed use.
