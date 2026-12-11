@@ -6,4 +6,6 @@ document.querySelectorAll('.player').forEach(function(p){
     v.controls=true; b.hidden=true; v.play(); v.focus();
   });
   v.addEventListener('play',function(){b.hidden=true; v.controls=true;});
+  var d=p.closest('details');
+  if(d) d.addEventListener('toggle',function(){ if(!d.open) v.pause(); });
 });
