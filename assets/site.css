@@ -80,3 +80,15 @@ main{max-width:1100px;margin:0 auto;padding:24px 0 40px}
 .pager{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:28px 24px 0;border-top:1px solid var(--line);margin:28px 24px 0}
 .crumbs{padding:0 24px 12px;font-size:.95rem}
 @media print{.site-header,.site-footer,.play{display:none}}
+
+/* Course introduction */
+.orientation{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.orientation section{min-width:0}
+.orientation .duration{font-size:1rem;font-weight:400;white-space:nowrap}
+.orientation .facts{grid-template-columns:1fr}
+.orientation .facts li{padding:9px 14px}
+.orientation .play{width:clamp(54px,12vw,76px);height:clamp(54px,12vw,76px)}
+.orientation .play:focus-visible{outline-color:#fff;outline-offset:4px}
+.orientation .tx{padding:6px 14px}
+@media(max-width:850px){.orientation{grid-template-columns:1fr}}
+@media(max-width:370px){.cards{grid-template-columns:1fr}}
