@@ -1,0 +1,15 @@
+Check the Resource Learners Will Use
+
+In Video 2, you revised a draft. Now check the version learners will actually use. A plan to check isn't a check. Keep a record of each check, and of anything you changed.
+
+Check the content with your own method. In the pricing case, redo the break-even math yourself. If there's a citation, find the source and read the passage. Does the conclusion follow from the case facts? Asking AI to confirm its own answer isn't an independent check.
+
+Next, try the task using only the student version. Could someone answer without comparing the two prices? Do your instructor notes answer the questions that were actually asked? Is a key detail missing? Also look at the examples and roles for unfair assumptions.
+
+Then check the file itself, in the format students will get. Look at the headings and reading order, whether tables are readable, and whether links and images make sense to someone who can't see them. ASU's accessibility website has guides for other formats. Asking AI for accessible content doesn't prove the file is accessible.
+
+If a check finds a problem, fix it, then recheck the parts the fix affects. If you change the prices in the case, recheck the answer key. You don't need to redo every check, but don't assume a changed part is still fine.
+
+I would like you to record each check in a short line: what you checked, how, and what you found. For example, I checked the answer key, redid the math by hand, and fixed a wrong cost in question 2.
+
+In the next video, we will decide what the resource is ready for, and explain why.

@@ -1,0 +1,17 @@
+Create, Adapt, and Revise Through Conversation
+
+In Video 1, you wrote a specification. Now ask for a first draft, and read what you actually get. Save that first draft, so you can show how the resource changes.
+
+Suppose the draft has a good case, but its last question asks students to define break-even. That's recall. Your goal is for students to recommend a price, using the data. That mismatch is the problem to fix, not the wording.
+
+As in Module 2, build on what the tool actually said. Name the problem, say the goal, and ask for one change. For example: “Question 3 lets students answer without the data. Revise it so they compare both prices and defend one. Keep my notes separate.” Then read the new response. It may fix one thing and break another.
+
+When you adapt material, you can make the steps and terms clearer. But keep the thinking students must do. If AI turns “compare two prices and defend one” into “which price is correct?”, it has removed the reasoning. Compare the revision with the original.
+
+The newest version isn't automatically the best. AI may reveal the answer, or swap in a weaker example. You can accept a change, edit it yourself, or reject it. Either way, note why.
+
+Save each version in your Workflow Kit folder, as you did in Module 5: version one, the AI's revision, and your reviewed version. Add a short note on what AI suggested, and what you kept, changed, or rejected.
+
+I would like you to make at least one real change to what students must do, not just to the wording. An improved draft still needs checking.
+
+In the next video, we will check the resource learners will actually use.
