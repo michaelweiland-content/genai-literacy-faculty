@@ -1,0 +1,15 @@
+Check Fairness, Access, and Transparency
+
+Video 2 checked what goes into the tool. This video checks what comes out and reaches learners. A fluent AI draft can still contain unsupported claims, unfair patterns, or barriers. In this module, you plan the checks. You will apply them when you build the resource in Module 6.
+
+Start with accuracy. Suppose AI writes a case that says an approach improves learning by 30 percent. A precise number sounds convincing, but it needs a real source. Find the original study or a source you trust, and check that it supports this claim. If the case is fictional, label it that way.
+
+Next, fairness. Look at patterns, not just names. If one group always has the answers and another always makes mistakes, changing the names will not fix it. Ask who has the expertise and who gets the blame, and whether the case facts support that. AI can point out patterns, but you judge them.
+
+Then access. If students must compare data, every student needs access to that data. An image-only chart can block some students, so plan a text or table version with the same information. Use ASU's accessibility guidance, and review any alt text AI writes.
+
+Finally, transparency. Say plainly what AI did, such as suggesting examples or drafting language, and what you reviewed. ASU's Digital Trust guidelines and the ASU Library's citation guidance can help. A citation does not make the content accurate.
+
+I would like you to turn each concern into a specific action. A concern becomes a change. A claim becomes a source to check. And anything that affects a student, like feedback, gets your review first.
+
+Next, you will practice these checks in the workflow lab, then apply them to your own plan.

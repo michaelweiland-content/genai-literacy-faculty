@@ -1,0 +1,17 @@
+Review the Whole Teaching Workflow
+
+Welcome to Module 4, Responsible AI in Academic Practice.
+
+In Module 3, you chose a next step. Now look at what happens between that decision and something your students use. Checking now makes the plan easy to adjust.
+
+Think of your plan in four stages, each with one question. Inputs: what will you share, and is it OK to share? AI output: what could be wrong or missing? Your review: what will you check and decide? Learners: who receives it, and in what form? For example, if AI suggests practice cases, you might share a goal and an example you wrote, check each case for accuracy and fit, and only then give the cases to students.
+
+Think about who else is affected. Students, if instructions are wrong or a format is hard to use. Colleagues and authors, if you use their material. People shown in examples, if they are portrayed unfairly.
+
+If you find a problem, keep the useful purpose and revise the affected step. For example, replace real student work with an example you write yourself. If a question is unresolved, pause just that step. Video 2 covers what is OK to share.
+
+In the practice, you will ask an AI chat to critique a short description of your plan. Treat its concerns as questions, not answers. A tool cannot give you permission. You check the sources and make the decisions.
+
+I would like you to map your own plan now. Start with your purpose, then the four stages: inputs, AI output, your review, and learners. Describe each in a few words, and leave out anything sensitive.
+
+Next, we will look at what is OK to share.
