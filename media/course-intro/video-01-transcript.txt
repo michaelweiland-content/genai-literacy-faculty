@@ -1,0 +1,13 @@
+Welcome to GenAI Literacy for Faculty
+
+Welcome to GenAI Literacy for Faculty. This course is about using generative AI in your teaching, with your expertise in charge.
+
+You don't need any prior experience with AI. You do need one teaching task you'd like to improve. You'll carry that one task through six modules.
+
+In Modules 1 and 2, you plan it and learn to guide a conversation with AI. In Modules 3 and 4, you explore approaches and check what's responsible. In Modules 5 and 6, you set up a workflow and build a resource you can actually use.
+
+Each module follows the same pattern. Short videos introduce the ideas. A lab gives you instant feedback on realistic cases. Then a required practice has you hold a real AI chat about your own task. Your work is self-assessed, and only completion is sent to Canvas.
+
+You'll need your ASU sign-in, an ASU AI chat tool from the AI Tools at ASU website, and Word or Google Docs. You don't need a personal subscription. Plan on about five to seven hours in total, at your own pace.
+
+I would like you to bring one teaching task you'd like to improve, something small that you know well. When you're ready, start with Module 1.
