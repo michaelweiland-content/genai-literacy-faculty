@@ -1,0 +1,15 @@
+Choose a Tool You Can Actually Use
+
+Welcome to Module 5, Working with GenAI: Tools, Skills, and Workflows.
+
+You have a reviewed plan from Module 4. Before choosing a tool, name the small piece of work you want help with, such as a short example or a clearer set of instructions. Then name what you may give the tool, and what you need to keep. That makes choosing a tool concrete.
+
+A model name doesn't tell you everything. The model writes the response. The environment, meaning your account, the interface, and its features, decides what you can actually do, like uploading files, keeping a project, or downloading a document. A familiar name doesn't guarantee a feature.
+
+Start at the AI Tools at ASU website, shown on screen. Follow the instructions for one tool, and sign in with your ASU account. Then run a real test. Once you can send and receive messages, you have what this module needs. Keep the information limits you set in Module 4. Choose one of the chat tools listed on that website, not CreateAI AI Builder. AI Builder is for building student-facing bots and interactions, not for open conversation with a model, so it doesn't fit this kind of planning work.
+
+Even without projects or downloads, a simple route works. Keep your brief and instructions in your own document. Paste what's appropriate into the chat. Copy the result back into a saved document, and review it. Pasting text doesn't change what you're allowed to share.
+
+I would like you to record your choice in three short parts: which tool and why it fits, how you accessed it, and what you confirmed by using it. Advanced features are optional.
+
+In the next video, we will organize the context the tool needs.

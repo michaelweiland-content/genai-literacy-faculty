@@ -1,0 +1,15 @@
+Organize Context and Reusable Instructions
+
+In Video 1, you chose a tool. Now organize what you give it. Good context is chosen on purpose, and each piece has a clear role.
+
+Use four roles. The brief explains your teaching purpose. Sources are material the work can rely on. Examples show a format, not facts. Directions say what you want done. Label each one, so the tool doesn't copy an example's content when you only wanted its format.
+
+Keep the pieces apart, in separate files or sections of one document: your inputs, your instructions, and the AI drafts with your review notes. Then it's easy to see what you supplied and what the AI suggested. A small sample is enough. You don't need a whole course.
+
+Continue a conversation while its context still helps. If it has drifted, start fresh with a short, reviewed summary of where things stand. As in Module 2, restating the purpose keeps the work on track. Don't assume a new chat remembers anything from another one.
+
+I would like you to write a short set of instructions you can reuse. Say what to do, what to ask if something is missing, how to format the result, and when to stop for your review. For example: draft one example from my brief, ask if the learning goal is missing, label invented details, and stop for my review. You still respond to what the AI actually produces.
+
+Normally, you paste your instructions in each time. Some tools also let you save them as a skill: a set of instructions, sometimes with examples or templates, that the tool uses automatically when a task calls for it. For this course, plain instructions are enough. Whichever you use, check what it asks for and where your review happens.
+
+In the next video, we will look at what changes when AI can choose its own steps.

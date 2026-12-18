@@ -1,0 +1,15 @@
+Save, Test, and Carry Your Workflow Forward
+
+In Video 3, you tested how the tool responds. Now test the result itself. Chats get long, and older messages are hard to find again. A saved file is something you can find, edit, and reuse.
+
+Start with the response you want to keep. In most chat tools, a small copy button sits just below each response. When you find it, click the copy button. Then open a new document in Word or Google Docs, click inside the page, and paste it in. If the tool has a download button instead, that works too. The file goes to your Downloads folder.
+
+Now save the document. Choose one course folder, like a folder in OneDrive or Google Drive. Inside it, add a folder named Workflow Kit, and save everything for this module there. Name each version by task, version, and status, for example: quiz feedback, version one, draft. Clear names keep you from overwriting a good version or sharing a draft by mistake. Keep instructor notes in a separate file, so a copy for students can't carry your answers.
+
+Close the document. Then go to your course folder and open the file by its name. This step proves the file was saved, it's where you expect, and you can edit it. A preview in the chat isn't a file. If the tool says it made a file, find it and open it yourself. A tool can describe an action it didn't take.
+
+Next, put the saved file beside the chat response and compare them. Copying often breaks formatting: headings turn into plain text, numbered lists restart, and tables fall apart. Check that the labels you added are still there, and that no notes ended up in the learner version. Fix what broke, then reopen the file to confirm the fix.
+
+I would like you to gather everything for this module in your Workflow Kit folder. This example shows Word files. Google Docs works the same way in Google Drive. Include the tool you used and what you confirmed it can do, your brief and reusable instructions, and your test, the saved sample with its separate instructor notes, and what you found. Add one change that would make you test again, like a new kind of source or a different format. With the kit, you start Module 6 from a tested setup, not from scratch.
+
+In Module 6, you will use this kit to build the full teaching resource and review its quality. A file that saves correctly still needs content worth teaching.

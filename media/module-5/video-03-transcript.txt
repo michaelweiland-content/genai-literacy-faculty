@@ -1,0 +1,15 @@
+Delegate Steps and Keep Control
+
+In Video 2, you wrote reusable instructions. Now decide which steps of your work the AI takes on, and which stay with you.
+
+Break the work into steps: the brief, a sample, your review, a revision, and the saved result. Give the AI steps like drafting a sample, suggesting options, or reformatting. Keep the steps that need your judgment: setting the goal, reviewing, and deciding.
+
+Hand off one step at a time. Give the AI only the material that step needs, and a clear place to stop, so you can check the result before moving on. Small handoffs are easier to review and easier to fix.
+
+Some decisions stay yours: changing the learning goal, replacing an original, and sharing or publishing anything. A finished draft is not a reason to take those steps. Some tools offer to take actions for you, like editing files. You don't need that for this course.
+
+Don't rely on what a tool says it will do. Test it. I would like you to test one instruction from Video 2. For example, leave the learning goal out of a short brief. Does the tool ask for it, invent one, or keep going? Note what you expected, what happened, and your next step. If it fails, revise the instruction and test again.
+
+Then respond, just as you did in Module 2. Ask a follow-up, correct a label, or test a limit. One success shows that this test worked, not that every future one will.
+
+In the next video, we will save the result and check that it works as a file.
